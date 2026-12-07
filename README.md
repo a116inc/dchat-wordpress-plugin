@@ -33,3 +33,15 @@ Copy just the `data-channel` value (`{slug}`) into the plugin's settings field â
 ## Uninstalling
 
 Deleting the plugin from wp-admin removes its stored setting (`dchat_webchat_slug`) automatically; no manual cleanup is needed.
+
+## Translations
+
+The plugin's admin-facing strings are translatable via the standard WordPress i18n functions (text domain `dchat-webchat`). A Brazilian Portuguese (`pt_BR`) translation ships in `dchat-webchat/languages/`, so if your site's admin language is set to PortuguÃªs do Brasil, the settings screen is already translated automatically.
+
+To add another language:
+
+1. Use the `dchat-webchat/languages/dchat-webchat.pot` template as a starting point.
+2. Translate it into a `dchat-webchat-{locale}.po` file (e.g. `dchat-webchat-pt_PT.po`), where `{locale}` matches a WordPress locale code.
+3. Compile it to `dchat-webchat-{locale}.mo` (e.g. with `msgfmt` or Poedit) and place both files in `dchat-webchat/languages/`.
+
+WordPress will pick up the matching translation automatically based on the site's configured language.

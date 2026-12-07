@@ -1,0 +1,45 @@
+# Copyright (C) 2026 dChat
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: dChat Webchat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/a116inc/dchat-wordpress-plugin/issues\n"
+"POT-Creation-Date: 2026-12-07T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07T00:00:00+00:00\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: dchat-webchat\n"
+
+#. Plugin Name of the plugin
+#: dchat-webchat.php:73
+#: dchat-webchat.php:74
+msgid "dChat Webchat"
+msgstr ""
+
+#. Description of the plugin
+#: dchat-webchat.php
+msgid "Embeds the dChat webchat widget on your site. Set your channel slug under Settings → dChat Webchat."
+msgstr ""
+
+#. Author of the plugin
+#: dchat-webchat.php
+msgid "dChat"
+msgstr ""
+
+#: dchat-webchat.php:53
+msgid "Widget Settings"
+msgstr ""
+
+#: dchat-webchat.php:60
+msgid "Channel Slug"
+msgstr ""
+
+#: dchat-webchat.php:86
+msgid "Enter the channel slug for the webchat widget you want to embed on this site."
+msgstr ""
+
+#: dchat-webchat.php:87
+msgid "You can find it in dChat under the channel's settings screen, where dChat already shows you an embed snippet for that channel."
+msgstr ""

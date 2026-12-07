@@ -11,6 +11,7 @@
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       dchat-webchat
+ * Domain Path:       /languages
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -20,6 +21,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( ! defined( 'DCHAT_WEBCHAT_BASE_URL' ) ) {
 	define( 'DCHAT_WEBCHAT_BASE_URL', 'https://sistema.dchat.com.br' );
 }
+
+/**
+ * Loads the plugin's translation files from its own languages directory.
+ */
+function dchat_webchat_load_textdomain(): void {
+	load_plugin_textdomain(
+		'dchat-webchat',
+		false,
+		dirname( plugin_basename( __FILE__ ) ) . '/languages'
+	);
+}
+add_action( 'plugins_loaded', 'dchat_webchat_load_textdomain' );
 
 /**
  * Registers the plugin's single setting (the dChat channel slug) with the
